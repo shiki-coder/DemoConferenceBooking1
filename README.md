@@ -138,12 +138,5 @@ Employee → Books Room → Approval → Room Status Updated
 
 ---
 
-##  Future Scope
-
-* Swagger UI
-* Email Notification
-* Role Based Access
-* Calendar Sync
-
 ---
 
